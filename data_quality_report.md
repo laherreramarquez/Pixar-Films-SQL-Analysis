@@ -38,3 +38,41 @@ Standardize column names	Pending
 Assign SQL data types	Pending
 Establish primary and foreign keys	Pending
 Validate cleaned dataset	Pending
+
+## Post-Transformation Data Validation
+
+**Date:** November 28, 2026
+
+### Table Structure
+
+| Table | Expected Records | Primary Key | Foreign Key |
+|---|---:|---|---|
+| pixar_films | 28 | film_id | N/A |
+| box_office | 28 | film_id | film_id |
+| public_response | 28 | film_id | film_id |
+| academy | 89 | academy_id | film_id |
+| genres | 204 | genre_id | film_id |
+| pixar_people | 260 | personnel_id | film_id |
+| **Total** | **637** | | |
+
+### Improvements Implemented
+
+- Standardized film identifiers across all six tables.
+- Established unique identifiers for tables containing multiple records per film.
+- Reviewed and standardized column data types.
+- Removed redundant film title columns after merging.
+- Validated relationship cardinalities in Power BI.
+- Preserved the original CSV files for reproducibility.
+
+### Remaining Validation
+
+- Confirm that missing-value placeholders have been converted to null where appropriate.
+- Review potential duplicate assignments.
+- Verify final record counts after importing into Azure SQL.
+- Validate referential integrity through SQL constraints.
+
+### Dataset Limitations
+
+The original dataset contains 637 records across six tables. Missing financial and audience response information may limit certain analyses.
+
+
