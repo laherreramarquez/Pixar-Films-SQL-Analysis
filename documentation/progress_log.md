@@ -28,7 +28,24 @@ Plan the database structure.
 Review the professor's Azure setup instructions.
 Prepare the data for import into Azure SQL Database.
 Phase 2: Azure Database Setup
-To be updated when work begins.
+### November 28, 2026 — Data Transformation
+
+#### pixar_films
+- Renamed the number column to film_id.
+- Verified column data types.
+- Confirmed 28 unique film identifiers with no missing values or errors.
+
+#### box_office
+- Merged with pixar_films using film titles and a Left Outer Join.
+- Added film_id to establish the proposed relationship.
+- Confirmed 28 unique film IDs with no unmatched records.
+- Removed the redundant film title column.
+- Converted NA budget values to null.
+- Standardized financial column data types.
+- Reordered columns to place film_id first.
+
+The original CSV files remain unchanged.
+
 Phase 3: T-SQL Analysis
 To be updated when work begins.
 Phase 4: Visualizations and Presentation
