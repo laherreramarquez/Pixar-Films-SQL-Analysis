@@ -1,0 +1,205 @@
+﻿genre_id,film_id,category,value
+1,1,Genre,Adventure
+2,1,Genre,Animation
+3,1,Genre,Comedy
+4,1,Subgenre,Buddy Comedy
+5,1,Subgenre,Computer Animation
+6,1,Subgenre,Fantasy
+7,1,Subgenre,Supernatural Fantasy
+8,1,Subgenre,Urban Adventure
+9,2,Genre,Adventure
+10,2,Genre,Animation
+11,2,Genre,Comedy
+12,2,Subgenre,Animal Adventure
+13,2,Subgenre,Computer Animation
+14,2,Subgenre,Quest
+15,3,Genre,Adventure
+16,3,Genre,Animation
+17,3,Genre,Comedy
+18,3,Subgenre,Computer Animation
+19,3,Subgenre,Fantasy
+20,3,Subgenre,Quest
+21,3,Subgenre,Supernatural Fantasy
+22,3,Subgenre,Urban Adventure
+23,4,Genre,Adventure
+24,4,Genre,Animation
+25,4,Genre,Comedy
+26,4,Subgenre,Buddy Comedy
+27,4,Subgenre,Computer Animation
+28,4,Subgenre,Fantasy
+29,4,Subgenre,Supernatural Fantasy
+30,4,Subgenre,Urban Adventure
+31,5,Genre,Adventure
+32,5,Genre,Animation
+33,5,Genre,Comedy
+34,5,Subgenre,Animal Adventure
+35,5,Subgenre,Buddy Comedy
+36,5,Subgenre,Computer Animation
+37,5,Subgenre,Quest
+38,5,Subgenre,Sea Adventure
+39,6,Genre,Action
+40,6,Genre,Adventure
+41,6,Genre,Animation
+42,6,Subgenre,Computer Animation
+43,6,Subgenre,Superhero
+44,6,Subgenre,Urban Adventure
+45,7,Genre,Adventure
+46,7,Genre,Animation
+47,7,Genre,Comedy
+48,7,Subgenre,Computer Animation
+49,7,Subgenre,Motorsport
+50,7,Subgenre,Sport
+51,8,Genre,Adventure
+52,8,Genre,Animation
+53,8,Genre,Comedy
+54,8,Subgenre,Animal Adventure
+55,8,Subgenre,Computer Animation
+56,8,Subgenre,Fantasy
+57,9,Genre,Adventure
+58,9,Genre,Animation
+59,9,Genre,Family
+60,9,Subgenre,Adventure Epic
+61,9,Subgenre,Artificial Intelligence
+62,9,Subgenre,Computer Animation
+63,9,Subgenre,Dystopian Sci-Fi
+64,9,Subgenre,Sci-Fi
+65,9,Subgenre,Space Sci-Fi
+66,10,Genre,Adventure
+67,10,Genre,Animation
+68,10,Genre,Comedy
+69,10,Subgenre,Coming-of-Age
+70,10,Subgenre,Computer Animation
+71,10,Subgenre,Globetrotting Adventure
+72,11,Genre,Adventure
+73,11,Genre,Animation
+74,11,Genre,Comedy
+75,11,Subgenre,Computer Animation
+76,11,Subgenre,Fantasy
+77,11,Subgenre,Supernatural Fantasy
+78,11,Subgenre,Urban Adventure
+79,12,Genre,Adventure
+80,12,Genre,Animation
+81,12,Genre,Comedy
+82,12,Subgenre,Car Action
+83,12,Subgenre,Computer Animation
+84,12,Subgenre,Crime
+85,12,Subgenre,Motorsport
+86,12,Subgenre,Sport
+87,12,Subgenre,Spy
+88,13,Genre,Action
+89,13,Genre,Adventure
+90,13,Genre,Animation
+91,13,Subgenre,Coming-of-Age
+92,13,Subgenre,Computer Animation
+93,13,Subgenre,Fairy Tale
+94,13,Subgenre,Quest
+95,13,Subgenre,Sword & Sorcery
+96,13,Subgenre,Teen Adventure
+97,14,Genre,Adventure
+98,14,Genre,Animation
+99,14,Genre,Comedy
+100,14,Subgenre,Computer Animation
+101,14,Subgenre,Fantasy
+102,15,Genre,Adventure
+103,15,Genre,Animation
+104,15,Genre,Comedy
+105,15,Subgenre,Coming-of-Age
+106,15,Subgenre,Computer Animation
+107,15,Subgenre,Fantasy
+108,16,Genre,Action
+109,16,Genre,Adventure
+110,16,Genre,Animation
+111,16,Subgenre,Animal Adventure
+112,16,Subgenre,Buddy Comedy
+113,16,Subgenre,Computer Animation
+114,16,Subgenre,Dinosaur Adventure
+115,17,Genre,Adventure
+116,17,Genre,Animation
+117,17,Genre,Comedy
+118,17,Subgenre,Animal Adventure
+119,17,Subgenre,Computer Animation
+120,17,Subgenre,Fantasy
+121,17,Subgenre,Sea Adventure
+122,18,Genre,Adventure
+123,18,Genre,Animation
+124,18,Genre,Comedy
+125,18,Subgenre,Car Action
+126,18,Subgenre,Computer Animation
+127,18,Subgenre,Motorsport
+128,18,Subgenre,Sport
+129,19,Genre,Adventure
+130,19,Genre,Animation
+131,19,Genre,Drama
+132,19,Subgenre,Computer Animation
+133,19,Subgenre,Fantasy
+134,19,Subgenre,Music
+135,19,Subgenre,Mystery
+136,19,Subgenre,Supernatural Fantasy
+137,20,Genre,Action
+138,20,Genre,Adventure
+139,20,Genre,Animation
+140,20,Subgenre,Computer Animation
+141,20,Subgenre,Sci-Fi
+142,20,Subgenre,Superhero
+143,20,Subgenre,Urban Adventure
+144,21,Genre,Adventure
+145,21,Genre,Animation
+146,21,Genre,Comedy
+147,21,Subgenre,Computer Animation
+148,21,Subgenre,Fantasy
+149,21,Subgenre,Road Trip
+150,21,Subgenre,Supernatural Fantasy
+151,21,Subgenre,Urban Adventure
+152,22,Genre,Adventure
+153,22,Genre,Animation
+154,22,Genre,Comedy
+155,22,Subgenre,Computer Animation
+156,22,Subgenre,Fantasy Epic
+157,22,Subgenre,Quest
+158,22,Subgenre,Supernatural Fantasy
+159,22,Subgenre,Sword & Sorcery
+160,23,Genre,Adventure
+161,23,Genre,Animation
+162,23,Genre,Comedy
+163,23,Subgenre,Computer Animation
+164,23,Subgenre,Fantasy
+165,23,Subgenre,Music
+166,24,Genre,Adventure
+167,24,Genre,Animation
+168,24,Genre,Comedy
+169,24,Subgenre,Coming-of-Age
+170,24,Subgenre,Computer Animation
+171,24,Subgenre,Fairy Tale
+172,24,Subgenre,Fantasy
+173,24,Subgenre,Sea Adventure
+174,25,Genre,Adventure
+175,25,Genre,Animation
+176,25,Genre,Comedy
+177,25,Subgenre,Coming-of-Age
+178,25,Subgenre,Computer Animation
+179,25,Subgenre,Fantasy
+180,25,Subgenre,Music
+181,25,Subgenre,Teen Comedy
+182,26,Genre,Action
+183,26,Genre,Adventure
+184,26,Genre,Animation
+185,26,Subgenre,Computer Animation
+186,26,Subgenre,Sci-Fi
+187,26,Subgenre,Space Sci-Fi
+188,26,Subgenre,Superhero
+189,26,Subgenre,Time Travel
+190,27,Genre,Adventure
+191,27,Genre,Animation
+192,27,Genre,Comedy
+193,27,Subgenre,Computer Animation
+194,27,Subgenre,Fantasy
+195,27,Subgenre,Romance
+196,27,Subgenre,Urban Adventure
+197,28,Genre,Adventure
+198,28,Genre,Animation
+199,28,Genre,Comedy
+200,28,Subgenre,Coming-of-Age
+201,28,Subgenre,Computer Animation
+202,28,Subgenre,Quest
+203,28,Subgenre,Teen Comedy
+204,28,Subgenre,Teen Drama
