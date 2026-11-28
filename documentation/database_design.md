@@ -128,9 +128,25 @@ The project will retain the original six data tables without adding supplementar
 - [x] Proposed table structures
 - [x] Proposed primary and foreign keys
 - [x] Proposed SQL data types
-- [ ] Team review of database design
-- [ ] Final ERD
-- [ ] Data transformation
+- [x] Team review of database design
+- [x] Final ERD
+- [x] Data transformation
 - [ ] Azure SQL Database creation
 - [ ] Table creation and data import
 - [ ] Database validation
+      
+## Entity Relationship Diagram (ERD)
+
+The relational database model was developed and validated using Microsoft Power BI. The model consists of six tables connected through five active relationships using film_id.
+
+![Pixar Database ERD](Pixar_Database_ERD.png)
+
+### Relationship Validation
+
+- Two one-to-one relationships.
+- Three one-to-many relationships.
+- All five relationships are active.
+- All relationships connect through film_id.
+- Pixar_films serves as the central parent table.
+
+The model will serve as the blueprint for implementing the relational database in Azure SQL.
