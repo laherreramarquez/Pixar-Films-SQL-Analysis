@@ -27,7 +27,7 @@ Identify primary keys and relationships.
 Plan the database structure.
 Review the professor's Azure setup instructions.
 Prepare the data for import into Azure SQL Database.
-Phase 2: Azure Database Setup
+
 ### November 28, 2026 — Data Transformation
 
 #### pixar_films
@@ -45,6 +45,49 @@ Phase 2: Azure Database Setup
 - Reordered columns to place film_id first.
 
 The original CSV files remain unchanged.
+
+### Data Preparation and Database Design
+
+**Date:** November 28, 2026
+
+#### Completed Activities
+
+- Imported the six original CSV files into Microsoft Power Query.
+- Excluded the data dictionary from the relational model.
+- Renamed the original number column to film_id in pixar_films.
+- Merged the five related tables with pixar_films to obtain consistent foreign keys.
+- Created surrogate primary keys for academy, genres, and pixar_people.
+- Reviewed column data types, missing values, and key uniqueness.
+- Loaded the six tables into Microsoft Power BI.
+- Established and validated five active relationships.
+- Created an Entity Relationship Diagram (ERD).
+- Uploaded the ERD to GitHub and embedded it in database_design.md.
+
+#### Relationship Validation
+
+- 6 relational tables.
+- 2 one-to-one relationships.
+- 3 one-to-many relationships.
+- All relationships use film_id.
+- All five relationships are active.
+
+#### Tools Used
+
+- Microsoft Power BI
+- Microsoft Power Query
+- GitHub
+- ChatGPT (technical guidance and documentation assistance)
+
+#### Next Steps
+
+- Complete the final data quality checks.
+- Export the transformed tables for SQL import.
+- Create the Azure SQL Database.
+- Implement primary and foreign key constraints.
+- Import and validate the prepared data.
+  
+Phase 2: Azure Database Setup
+
 
 Phase 3: T-SQL Analysis
 To be updated when work begins.
