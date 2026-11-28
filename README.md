@@ -96,13 +96,7 @@ The project will include:
 
 *Our completed visualizations will be added here, including at least two charts displayed directly in the README.*
 
-## 9. Generative AI Disclosure
-
-Generative AI was used to assist with initial project planning, dataset inspection, and drafting documentation.
-
-Any additional permitted AI assistance will be documented as the project progresses. Core SQL queries and required analytical work will be developed by the team members in accordance with course guidelines.
-
-## 10. References
+## 9. References
 
 - [Maven Analytics — Pixar Films Dataset](https://mavenanalytics.io/data-playground/pixar-films)
 
