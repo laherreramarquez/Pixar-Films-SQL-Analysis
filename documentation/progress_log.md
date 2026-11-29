@@ -112,6 +112,64 @@ are ready for implementation in Azure SQL Database.
 
 Phase 2: Azure Database Setup
 
+## November 28, 2026 — Azure SQL Database Implementation
+
+### Objectives
+- Implement the relational database design in Microsoft Azure SQL Database.
+- Populate the database using the six cleaned and transformed datasets.
+- Establish and validate primary and foreign key constraints.
+- Document the implementation process and validation results in GitHub.
+
+### Tasks Completed
+- Created the `PixarFilmsDB` database using the Azure for Students subscription and free Azure SQL Database offer.
+- Utilized the existing Azure SQL logical server.
+- Created six relational tables under the `dbo` schema.
+- Defined six primary key constraints and five foreign key constraints.
+- Successfully inserted 637 records using T-SQL.
+- Validated record counts across all six tables.
+- Verified that all five foreign key constraints are enabled and trusted.
+- Created a dedicated `sql` directory in the GitHub repository.
+- Uploaded the database setup and validation scripts.
+- Created Azure SQL implementation documentation.
+- Uploaded screenshots as supporting evidence of successful database validation.
+
+### Database Validation Results
+
+| Table | Record Count |
+|---|---:|
+| pixar_films | 28 |
+| box_office | 28 |
+| public_response | 28 |
+| academy | 89 |
+| genres | 204 |
+| pixar_people | 260 |
+| **Total** | **637** |
+
+### Deliverables
+- [Database Setup Script](../sql/01_database_setup.sql)
+- [Database Validation Script](../sql/02_database_validation.sql)
+- [SQL Scripts Documentation](../sql/README.md)
+- [Azure SQL Implementation](azure_implementation.md)
+- [Record Count Validation](azure_record_validation.png)
+- [Primary and Foreign Key Validation](azure_key_validation.png)
+- [Referential Integrity Validation](azure_referential_integrity.png)
+
+### Outcome
+The Pixar Films relational database was successfully implemented and populated in Microsoft Azure SQL Database. Record counts, primary keys, foreign keys, and foreign key enforcement were validated successfully.
+
+The database is ready for exploratory data analysis and analytical T-SQL queries.
+
+### Next Steps
+- Conduct exploratory data analysis.
+- Review and finalize the research questions.
+- Develop analytical T-SQL queries.
+- Apply advanced SQL techniques, including joins, CTEs, aggregate functions, and window functions.
+- Create visualizations to communicate analytical findings.
+- Document insights and conclusions.
+
+**Status: Completed**
+
+
 
 Phase 3: T-SQL Analysis
 To be updated when work begins.
