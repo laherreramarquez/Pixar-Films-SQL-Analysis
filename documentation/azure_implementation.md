@@ -136,3 +136,26 @@ The Pixar Films relational database was successfully implemented in Microsoft Az
 Record count validation, primary key verification, and foreign key enforcement checks were completed successfully.
 
 The database provides a structured foundation for the next phase of the project, which will focus on analytical T-SQL queries to investigate financial performance, critical reception, audience response, creative characteristics, and Academy Award recognition across Pixar films.
+
+## Azure SQL Validation Evidence
+
+### Record Count Validation
+
+The following results confirm that all six tables were successfully populated with a combined total of 637 records.
+
+![Azure SQL Record Count Validation](azure_record_validation.png)
+
+### Primary and Foreign Key Validation
+
+The database contains six primary key constraints and five foreign key constraints, consistent with the relational database design.
+
+![Azure SQL Key Validation](azure_key_validation.png)
+
+### Referential Integrity Validation
+
+All five foreign key relationships reference the central `pixar_films` table through `film_id`.
+
+The validation results confirm that all foreign key constraints are enabled and trusted, supporting referential integrity across the database.
+
+![Azure SQL Referential Integrity](azure_referential_integrity.png)
+
