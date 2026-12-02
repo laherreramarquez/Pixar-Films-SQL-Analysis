@@ -175,3 +175,66 @@ Phase 3: T-SQL Analysis
 To be updated when work begins.
 Phase 4: Visualizations and Presentation
 To be updated when work begins.
+
+---
+
+## December 2, 2026 — Exploratory Data Analysis
+
+### Completed Tasks
+
+- Developed 12 analytical business questions.
+- Created and tested 12 T-SQL queries in Azure SQL Database.
+- Analyzed financial performance, audience reception,
+  creative factors, and industry recognition.
+- Reviewed and simplified SQL queries while maintaining
+  course requirements.
+- Documented analytical results and business findings.
+- Developed an overall film performance ranking methodology.
+- Uploaded 03_exploratory_data_analysis.sql to GitHub.
+- Updated the SQL README and execution order.
+- Identified four potential visualizations for the
+  final presentation.
+
+### SQL Concepts Implemented
+
+- INNER JOIN and LEFT JOIN
+- Aggregate functions
+- GROUP BY and HAVING
+- Subqueries
+- Common Table Expressions (CTEs)
+- CASE and conditional aggregation
+- Standard deviation
+- Window functions
+- Ranking functions
+- Moving averages
+
+### Key Analytical Findings
+
+- Inside Out 2 generated the highest worldwide revenue.
+- Toy Story achieved the highest revenue-to-budget ratio.
+- Highly rated films generated greater average revenue
+  than lower-rated films.
+- Lee Unkrich demonstrated strong commercial performance
+  and consistent audience ratings.
+- Teen Comedy generated the highest average revenue
+  among qualifying genre classifications.
+- The Inside Out franchise demonstrated the highest
+  average worldwide revenue.
+- Coco and Brave achieved a 100% Academy Award win rate.
+- Toy Story 3 ranked first under the proposed overall
+  performance methodology.
+
+### Next Steps
+
+- Create and validate a SQL view.
+- Develop a parameterized stored procedure with IF/ELSE.
+- Create four analytical visualizations.
+- Finalize project documentation.
+- Develop the final presentation.
+- Conduct final validation against project requirements.
+
+### Project Status
+
+Database implementation and exploratory data analysis
+are complete. Advanced SQL implementation, visualization,
+and presentation development remain pending.
