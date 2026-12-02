@@ -74,23 +74,80 @@ The project will include:
 - At least four visualizations
 - A final presentation of findings
 
-## 6. Project Progress
+## 6. ## Project Status
 
-- [x] Team members and topic approved
-- [x] Downloaded original Pixar dataset
-- [x] Completed preliminary dataset inspection
-- [ ] Designed database structure
-- [ ] Created Azure SQL Database
-- [ ] Imported and validated data
-- [ ] Completed T-SQL analysis
-- [ ] Created SQL view and stored procedure
-- [ ] Developed visualizations
-- [ ] Prepared final presentation
-- [ ] Submitted GitHub repository
+### Completed
+
+- [x] Project topic and business objectives
+- [x] Dataset collection and preparation
+- [x] Data quality assessment
+- [x] Relational database design
+- [x] Entity Relationship Diagram (ERD)
+- [x] Microsoft Azure SQL Database implementation
+- [x] Database validation and referential integrity
+- [x] Development of 12 analytical SQL queries
+- [x] Exploratory data analysis and findings
+
+### Remaining Deliverables
+
+- [ ] SQL view
+- [ ] Parameterized stored procedure with IF/ELSE
+- [ ] Four analytical visualizations
+- [ ] Final project documentation
+- [ ] Final presentation
+- [ ] Final validation and submission
+
+For a detailed history of project development, see the
+[Project Progress Log](documentation/progress_log.md).
 
 ## 7. Data Analysis and Findings
 
-*This section will be updated as we complete our SQL queries and interpret our results.*
+## Exploratory Data Analysis
+
+The project includes 12 analytical SQL queries developed
+and executed using T-SQL in Microsoft Azure SQL Database.
+
+The analysis addresses four primary business categories:
+
+| Category | Analytical Focus | Queries |
+|---|---|---|
+| Financial Performance | Revenue, budget efficiency, international markets, and historical trends | 1–4 |
+| Audience and Critical Reception | Review scores, rating differences, and commercial performance | 5–7 |
+| Creative and Production Factors | Directors, genres, and franchise performance | 8–10 |
+| Industry Recognition and Overall Success | Academy Awards and overall film rankings | 11–12 |
+
+### SQL Techniques Implemented
+
+- INNER JOIN and LEFT JOIN
+- Aggregate functions
+- GROUP BY and HAVING
+- Subqueries
+- Common Table Expressions (CTEs)
+- CASE statements and conditional aggregation
+- Standard deviation
+- Window functions (RANK, DENSE_RANK, LAG)
+- Moving averages
+
+[View the Exploratory Data Analysis SQL Script](sql/03_exploratory_data_analysis.sql)
+
+## Key Analytical Findings
+
+| Analytical Area | Key Finding |
+|---|---|
+| Total Worldwide Revenue | Approximately $17.04 billion across 28 films |
+| Highest-Grossing Film | Inside Out 2 ($1.70 billion) |
+| Production Efficiency | Toy Story generated 13.15 times its production budget in worldwide revenue |
+| Audience Reception | Highly rated films generated greater average revenue than lower-rated films |
+| Director Performance | Lee Unkrich achieved the highest average IMDb score and worldwide revenue among qualifying directors |
+| Genre Performance | Teen Comedy generated the highest average worldwide revenue among qualifying classifications |
+| Franchise Performance | The Inside Out franchise achieved the highest average worldwide revenue |
+| Academy Award Recognition | Coco and Brave achieved a 100% nomination-to-win rate |
+| Overall Performance | Toy Story 3 ranked first under the proposed multidimensional ranking methodology |
+
+The findings demonstrate that commercial success,
+audience reception, and industry recognition do not
+always align. Evaluating multiple performance indicators
+provides a more comprehensive understanding of film success.
 
 ## 8. Visualizations
 
