@@ -1,6 +1,8 @@
 # SQL Scripts
 
-This directory contains the T-SQL scripts used to implement and validate the Pixar Films relational database in Microsoft Azure SQL Database.
+This directory contains the T-SQL scripts used to implement,
+validate, and analyze the Pixar Films relational database
+in Microsoft Azure SQL Database.
 
 ## Execution Order
 
@@ -8,6 +10,7 @@ This directory contains the T-SQL scripts used to implement and validate the Pix
 |---|---|
 | `01_database_setup.sql` | Creates six relational tables, defines primary and foreign key constraints, and inserts the cleaned dataset. |
 | `02_database_validation.sql` | Validates record counts, key constraints, and referential integrity. |
+| `03_exploratory_data_analysis.sql` | Contains 12 analytical queries evaluating financial performance, audience reception, creative factors, and industry recognition. |
 
 ## Database Environment
 
@@ -22,3 +25,32 @@ This directory contains the T-SQL scripts used to implement and validate the Pix
 ## Implementation Status
 
 The database was successfully implemented on November 28, 2026. Record count reconciliation, key constraint verification, and foreign key relationship validation were completed successfully.
+
+## Exploratory Data Analysis
+
+The exploratory data analysis script contains 12 analytical
+queries organized into four business categories.
+
+| Category | Queries |
+|---|---|
+| Financial Performance | 1–4 |
+| Audience and Critical Reception | 5–7 |
+| Creative and Production Factors | 8–10 |
+| Industry Recognition and Overall Success | 11–12 |
+
+### SQL Concepts Demonstrated
+
+- INNER JOIN and LEFT JOIN
+- Aggregate functions
+- GROUP BY and HAVING
+- Subqueries
+- Common Table Expressions (CTEs)
+- CASE statements
+- Conditional aggregation
+- Standard deviation
+- Window functions
+- Ranking functions
+- Moving averages
+
+All 12 analytical queries have been executed and tested
+in Microsoft Azure SQL Database.
