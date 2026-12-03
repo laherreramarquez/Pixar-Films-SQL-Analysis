@@ -212,6 +212,20 @@ Toy Story 3 achieved the highest overall ranking, followed by Coco, based on an 
 - [Excel Workbook and Analytical Data](visualizations/Pixar_Analytical_Visualizations.xlsx)
 - [T-SQL Analytical Queries](sql/03_exploratory_data_analysis.sql)
 
+## Final Presentation
+
+Our final presentation, Pixar Films: Beyond the Box Office,
+summarizes the project's analytical objectives, database
+implementation, key findings, visualizations, SQL techniques,
+and business recommendations.
+
+- [Final PowerPoint Presentation](presentation/Pixar_Final_Presentation.pptx)
+- [Presentation Overview](presentation/README.md)
+
+The presentation highlights the relationship between
+commercial performance, audience reception, franchise
+development, and Academy Award recognition.
+
 ## 9. References
 
 - [Maven Analytics — Pixar Films Dataset](https://mavenanalytics.io/data-playground/pixar-films)
@@ -219,5 +233,18 @@ Toy Story 3 achieved the highest overall ranking, followed by Coco, based on an 
 Additional sources will be added as needed.
 
 ---
+
+## Generative AI Disclosure
+
+ChatGPT was used during project development to assist with:
+
+- Database conversion and implementation guidance.
+- Database view and stored procedure implementation guidance.
+- Analytical interpretation and visualization guidance.
+- GitHub documentation and presentation drafting.
+
+The project team executed and validated the SQL queries
+in Microsoft Azure SQL Database and reviewed the
+resulting analytical findings.
 
 **Project Contributors:** Laura Herrera and Angel Colonia
