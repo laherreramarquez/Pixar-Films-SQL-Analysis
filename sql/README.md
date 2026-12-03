@@ -12,6 +12,7 @@ in Microsoft Azure SQL Database.
 | `02_database_validation.sql` | Validates record counts, key constraints, and referential integrity. |
 | `03_exploratory_data_analysis.sql` | Contains 12 analytical queries evaluating financial performance, audience reception, creative factors, and industry recognition. |
 | `04_database_views.sql` | Creates and validates a reusable database view combining film information, financial performance, and public reception metrics. |
+| `05_stored_procedures.sql` | Creates and validates a parameterized stored procedure incorporating IF/ELSE conditional logic and dynamic film filtering. |
 
 ## Database Environment
 
@@ -91,6 +92,51 @@ the need to repeatedly join these tables.
 
 **Class Reference:** Lecture 11, Part 2 — Creating
 Database Views.
+
+**Status:** Successfully implemented and validated
+in Microsoft Azure SQL Database.
+
+## Stored Procedure
+
+### dbo.uspGetFilmPerformance
+
+The stored procedure retrieves Pixar film performance
+based on a user-defined minimum IMDb score.
+
+It utilizes the previously created dbo.vFilmPerformance
+database view to simplify data retrieval and eliminate
+repetitive joins.
+
+The procedure uses IF/ELSE conditional logic to validate
+the supplied parameter before executing the query.
+
+### SQL Concepts Demonstrated
+
+- CREATE PROCEDURE
+- DROP PROCEDURE IF EXISTS
+- Input parameters
+- DECIMAL data type
+- IF/ELSE conditional logic
+- BEGIN/END
+- BETWEEN
+- EXEC
+- Database view integration
+- Dynamic filtering
+
+### Validation Results
+
+| Test | Input | Result | Status |
+|---|---|---|---|
+| Valid input | 8.0 | 11 films | Passed |
+| Dynamic parameter | 7.0 | 24 films | Passed |
+| Invalid input | 11.0 | Validation message | Passed |
+| No matching records | 10.0 | 0 films | Passed |
+
+Both conditional branches executed successfully.
+
+**Class References:**
+- Lecture 10, Part 3 - Conditional Logic with IF/ELSE
+- Lecture 10, Part 5 - Stored Procedures
 
 **Status:** Successfully implemented and validated
 in Microsoft Azure SQL Database.
