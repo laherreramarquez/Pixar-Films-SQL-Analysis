@@ -11,6 +11,7 @@ in Microsoft Azure SQL Database.
 | `01_database_setup.sql` | Creates six relational tables, defines primary and foreign key constraints, and inserts the cleaned dataset. |
 | `02_database_validation.sql` | Validates record counts, key constraints, and referential integrity. |
 | `03_exploratory_data_analysis.sql` | Contains 12 analytical queries evaluating financial performance, audience reception, creative factors, and industry recognition. |
+| `04_database_views.sql` | Creates and validates a reusable database view combining film information, financial performance, and public reception metrics. |
 
 ## Database Environment
 
@@ -53,4 +54,43 @@ queries organized into four business categories.
 - Moving averages
 
 All 12 analytical queries have been executed and tested
+in Microsoft Azure SQL Database.
+## Database View
+
+### dbo.vFilmPerformance
+
+The database view consolidates information from three
+related tables:
+
+- pixar_films
+- box_office
+- public_response
+
+The view simplifies analytical queries by eliminating
+the need to repeatedly join these tables.
+
+### SQL Concepts Demonstrated
+
+- CREATE VIEW
+- DROP VIEW IF EXISTS
+- INNER JOIN
+- Column aliases
+- Calculated columns
+- NULLIF
+- ROUND
+
+### Validation Results
+
+| Validation | Result |
+|---|---|
+| Total records | 28 |
+| Unique films | 28 |
+| Duplicate records | 0 |
+| Missing budget handling | Passed |
+| Business demonstration | 9 qualifying films |
+
+**Class Reference:** Lecture 11, Part 2 — Creating
+Database Views.
+
+**Status:** Successfully implemented and validated
 in Microsoft Azure SQL Database.
