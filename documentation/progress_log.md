@@ -238,3 +238,53 @@ To be updated when work begins.
 Database implementation and exploratory data analysis
 are complete. Advanced SQL implementation, visualization,
 and presentation development remain pending.
+
+---
+
+## December 2, 2026 — Database View Implementation
+
+### Completed Tasks
+
+- Created 04_database_views.sql.
+- Implemented dbo.vFilmPerformance in Azure SQL Database.
+- Consolidated film information, financial metrics,
+  and public reception data into a reusable view.
+- Validated record counts and uniqueness.
+- Confirmed correct handling of missing production budgets.
+- Executed a practical business demonstration query.
+- Uploaded the SQL script and supporting validation
+  screenshots to GitHub.
+
+### Validation Results
+
+- Total records: 28
+- Unique films: 28
+- Duplicate records: 0
+- Missing budget handling: Passed
+- Business demonstration: 9 qualifying films
+
+### Key Findings
+
+Nine Pixar films achieved an IMDb score of at least
+8.0 and worldwide revenue exceeding $500 million.
+
+Toy Story 3 generated the highest worldwide revenue
+among qualifying films, while Finding Nemo achieved
+the highest revenue-to-budget ratio of 9.27.
+
+### Supporting Evidence
+
+- [Record Count Validation](azure_view_validation.png)
+- [Missing Budget Validation](azure_view_null_validation.png)
+- [Business Query Results](azure_view_query_results.png)
+
+### Next Steps
+
+- Develop a parameterized stored procedure with IF/ELSE.
+- Create four analytical visualizations.
+- Finalize project documentation.
+- Develop the final presentation.
+- Conduct final project validation.
+
+**Project Status:** Database implementation, exploratory
+data analysis, and database view implementation completed.
