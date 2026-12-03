@@ -87,11 +87,11 @@ The project will include:
 - [x] Database validation and referential integrity
 - [x] Development of 12 analytical SQL queries
 - [x] Exploratory data analysis and findings
+- [x] SQL view
+- [x] Parameterized stored procedure with IF/ELSE
 
 ### Remaining Deliverables
 
-- [ ] SQL view
-- [ ] Parameterized stored procedure with IF/ELSE
 - [ ] Four analytical visualizations
 - [ ] Final project documentation
 - [ ] Final presentation
@@ -129,6 +129,27 @@ The analysis addresses four primary business categories:
 - Moving averages
 
 [View the Exploratory Data Analysis SQL Script](sql/03_exploratory_data_analysis.sql)
+
+## Stored Procedure Implementation
+
+A parameterized stored procedure,
+`dbo.uspGetFilmPerformance`, was developed to retrieve
+film performance based on a user-defined minimum IMDb
+score.
+
+The procedure incorporates IF/ELSE conditional logic
+to validate user input and utilizes the existing
+database view to simplify data retrieval.
+
+### Validation Summary
+
+- Successful execution with valid parameters.
+- Dynamic filtering based on user input.
+- Correct handling of invalid rating values.
+- Correct handling of searches with no matching films.
+- All four validation tests passed.
+
+[View the Stored Procedure SQL Script](sql/05_stored_procedures.sql)
 
 ## Key Analytical Findings
 
