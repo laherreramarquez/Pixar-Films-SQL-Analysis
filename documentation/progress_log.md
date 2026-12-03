@@ -343,3 +343,46 @@ rating thresholds without rewriting SQL queries.
 implementation and validation tasks are complete.
 Visualization and presentation development remain
 pending.
+
+## Data Visualization and Business Insights
+
+**Date:** December 2, 2026  
+**Status:** Completed
+
+### Activities Completed
+
+- Exported validated T-SQL analytical query results from Microsoft Azure SQL Database.
+- Imported and formatted query results in Microsoft Excel.
+- Developed four analytical visualizations to communicate key business findings.
+- Applied consistent formatting, chart titles, axis labels, data labels, and analytical interpretations.
+- Created a dedicated `visualizations/` directory in the GitHub repository.
+- Uploaded all four visualization images and the Excel workbook.
+- Created a visualization README documenting the methodology and key findings.
+
+### Completed Visualizations
+
+| SQL Query | Visualization | Chart Type |
+|---|---|---|
+| Query 4 | Historical Worldwide Revenue Trends | Line Chart |
+| Query 7 | Audience Ratings and Revenue | Column Chart |
+| Query 10 | Franchise Performance | Horizontal Bar Chart |
+| Query 12 | Overall Film Performance | Horizontal Bar Chart |
+
+### Key Findings
+
+- Pixar experienced a significant decline in box office revenue between 2020 and 2022, followed by a strong recovery in 2024.
+- Highly and moderately rated films generated similar average revenue, while lower-rated films earned substantially less.
+- All six franchise groups generated higher average worldwide revenue than standalone films.
+- Toy Story 3 achieved the highest overall ranking based on financial performance, audience ratings, and Academy Award recognition.
+
+### Outcome
+
+Successfully completed the four required analytical visualizations. The visualizations translate SQL query results into meaningful business insights and support the final project presentation.
+
+### Next Steps
+
+- Update the main project README.
+- Prepare the final project presentation.
+- Conduct a final audit against the project requirements.
+- Verify repository organization and documentation.
+- Complete the final project submission.
