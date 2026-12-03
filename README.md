@@ -89,12 +89,12 @@ The project will include:
 - [x] Exploratory data analysis and findings
 - [x] SQL view
 - [x] Parameterized stored procedure with IF/ELSE
+- [x] Four analytical visualizations
+- [x] Final project documentation
+- [x] Final presentation
 
 ### Remaining Deliverables
 
-- [ ] Four analytical visualizations
-- [ ] Final project documentation
-- [ ] Final presentation
 - [ ] Final validation and submission
 
 For a detailed history of project development, see the
@@ -172,7 +172,45 @@ provides a more comprehensive understanding of film success.
 
 ## 8. Visualizations
 
-*Our completed visualizations will be added here, including at least two charts displayed directly in the README.*
+Four analytical visualizations were developed in Microsoft Excel using validated T-SQL query results from the Azure SQL database. These visualizations communicate key business insights across financial performance, audience reception, franchise development, and industry recognition.
+
+### 1. Historical Worldwide Revenue Trends
+
+**SQL Query 4 — Financial Performance Over Time**
+
+![Worldwide Revenue Trends](visualizations/01_worldwide_revenue_trends.png)
+
+Pixar experienced a significant decline in box office revenue between 2020 and 2022, followed by a strong recovery with Inside Out 2 reaching $1.70 billion in worldwide revenue in 2024.
+
+### 2. Audience Ratings and Revenue
+
+**SQL Query 7 — Audience Reception and Commercial Performance**
+
+![Audience Ratings and Revenue](visualizations/02_audience_ratings_revenue.png)
+
+Highly and moderately rated films generated similar average worldwide revenue, while lower-rated films earned substantially less.
+
+### 3. Franchise Performance
+
+**SQL Query 10 — Franchise Commercial Performance**
+
+![Franchise Performance](visualizations/03_franchise_performance.png)
+
+All six franchise groups generated higher average worldwide revenue than standalone films. Inside Out led with an average of $1.28 billion per film.
+
+### 4. Overall Film Performance
+
+**SQL Query 12 — Multidimensional Performance Ranking**
+
+![Overall Film Performance](visualizations/04_overall_film_performance.png)
+
+Toy Story 3 achieved the highest overall ranking, followed by Coco, based on an equally weighted combination of worldwide revenue, IMDb ratings, and Academy Award wins.
+
+### Visualization Resources
+
+- [Visualization Documentation](visualizations/README.md)
+- [Excel Workbook and Analytical Data](visualizations/Pixar_Analytical_Visualizations.xlsx)
+- [T-SQL Analytical Queries](sql/03_exploratory_data_analysis.sql)
 
 ## 9. References
 
