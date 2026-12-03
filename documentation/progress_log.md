@@ -288,3 +288,58 @@ the highest revenue-to-budget ratio of 9.27.
 
 **Project Status:** Database implementation, exploratory
 data analysis, and database view implementation completed.
+
+---
+
+## December 2, 2026 — Stored Procedure Implementation
+
+### Completed Tasks
+
+- Created 05_stored_procedures.sql.
+- Implemented dbo.uspGetFilmPerformance in Azure SQL
+  Database.
+- Incorporated a user-defined IMDb rating parameter.
+- Implemented IF/ELSE conditional logic for input
+  validation.
+- Integrated the previously created database view.
+- Successfully executed four validation tests.
+- Uploaded the SQL script and supporting screenshots
+  to GitHub.
+- Updated the SQL README and execution order.
+
+### Validation Results
+
+- Minimum IMDb score of 8.0: 11 films.
+- Minimum IMDb score of 7.0: 24 films.
+- Invalid IMDb score of 11.0: Validation message.
+- Minimum IMDb score of 10.0: No matching records.
+
+All four validation tests passed successfully,
+confirming that both IF and ELSE branches function
+as intended.
+
+### Business Value
+
+The stored procedure allows analysts to dynamically
+retrieve film performance based on different audience
+rating thresholds without rewriting SQL queries.
+
+### Supporting Evidence
+
+- [Valid Input](azure_procedure_valid_input.png)
+- [Dynamic Parameter](azure_procedure_parameter_test.png)
+- [Invalid Input](azure_procedure_invalid_input.png)
+- [No Matching Records](azure_procedure_no_results.png)
+
+### Next Steps
+
+- Create four analytical visualizations.
+- Finalize project documentation.
+- Develop and rehearse the final presentation.
+- Conduct final validation against project requirements.
+- Prepare the final submission.
+
+**Project Status:** All planned technical SQL
+implementation and validation tasks are complete.
+Visualization and presentation development remain
+pending.
